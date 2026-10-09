@@ -133,7 +133,7 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## Support the package
 
-If darvis/livewire-honeypot saves you time, a star on [GitHub](https://github.com/ArvidDeJong/livewire-honeypot) or a favourite on [Packagist](https://packagist.org/packages/darvis/livewire-honeypot) helps other developers find it.
+If darvis/livewire-honeypot saves you time, buy me a beer 🍺: [sponsor me on GitHub](https://github.com/sponsors/ArvidDeJong).
 
 ## Contributing
 
