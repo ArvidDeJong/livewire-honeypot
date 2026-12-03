@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- The Boost guideline and skill no longer refer to older package versions; a host app that reads them always has the current version.
+
 ## [1.6.1] - 2026-09-24
 ### Added
 - README: an overview of the `.env` variables, with their defaults and when to change them
